@@ -2,8 +2,8 @@
 
 Website for **Huurbaken**, a fictional German company that buys rented homes and buildings directly from owners. Main goal: property owners leave their details so Huurbaken can contact them.
 
-- Live site: _add link_
-- API: _add link_
+- Live site: https://huurbaken-phi.vercel.app
+- API: https://huurbaken-c4x3.onrender.com
 
 ## Stack
 - **Client:** Next.js 14 (App Router), Tailwind CSS, lucide-react. Hosted on Vercel.
