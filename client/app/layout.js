@@ -19,6 +19,9 @@ export const metadata = {
   title: "Huurbaken | Wij kopen verhuurde woningen · We buy rented homes",
   description:
     "Huurbaken koopt verhuurde woningen en gebouwen rechtstreeks van eigenaren. / Huurbaken buys rented homes and buildings directly from owners.",
+     other: {
+    google: "notranslate",
+  },
 };
 
 export const viewport = {
@@ -27,7 +30,9 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="nl" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
+    <html lang="nl" 
+    translate="no"
+    className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <body className="font-body antialiased">
         <LanguageProvider>
           <Navbar />
